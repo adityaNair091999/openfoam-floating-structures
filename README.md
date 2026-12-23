@@ -38,6 +38,13 @@ The spring acts in both tension and compression. It does not go slack like a rop
 
 Build it as part of a user restraint library linked against `rigidBodyDynamics`, then load that library in your case.
 
+## Publications
+
+This code belongs to the work published in *Marine Structures*. If you use it, please cite:
+
+1. Nair, A., Mi, C., Verdin, P. G. and Huang, L. (2026). High-fidelity simulation of a novel rope-mesh structure for a floating photovoltaic array in waves. *Marine Structures*, 109, 104089. https://doi.org/10.1016/j.marstruc.2026.104089
+2. Nair, A., Verdin, P. G. and Huang, L. Array scaling effects on hydrodynamic loading, connector force distribution and mooring response in rope-mesh floating photovoltaic system. *Marine Structures*, 112, 104249. https://doi.org/10.1016/j.marstruc.2026.104249
+
 ## Status
 
 This repository holds source only. It has not been compiled from this copy, and it has no test case.
